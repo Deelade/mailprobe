@@ -1,0 +1,30 @@
+From: "PayPal Billing" <billing@paypa1.com>
+To: victim@company.example
+Subject: Urgent: verify your account today
+Date: Sat, 19 Dec 2026 22:41:07 +0000
+Message-ID: <20261219224107.7b2e@mail-relay.net>
+Return-Path: <bounce-918273@mail-relay.net>
+Reply-To: "PayPal Support" <support@paypal-secure.net>
+Authentication-Results: mx.company.example;
+ spf=fail smtp.mailfrom=mail-relay.net;
+ dkim=none (message not signed) header.d=none;
+ dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=paypa1.com
+Received: from mx.company.example (mx.company.example [10.20.30.40])
+ by mail.company.example (Postfix) with ESMTPS id A1B2C3D4
+ for <victim@company.example>; Sat, 19 Dec 2026 22:41:09 +0000
+Received: from mail-relay.net (mail-relay.net [198.51.100.41])
+ by mx.company.example (Postfix) with ESMTPS id 5E6F7A8B
+ for <victim@company.example>; Sat, 19 Dec 2026 22:41:08 +0000
+Received: from smtp.mail-relay.net (smtp.mail-relay.net [203.0.113.77])
+ by mail-relay.net (Postfix) with ESMTPS id 9C0D1E2F
+ for <victim@company.example>; Sat, 19 Dec 2026 22:41:07 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer,
+
+We detected unusual activity on your account. Please confirm your identity
+within 24 hours by replying to this message with your password and billing
+details, or your account will be suspended.
+
+PayPal Billing Team

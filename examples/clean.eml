@@ -1,0 +1,33 @@
+From: Alice Rivera <alice@example.org>
+To: Bob Chen <bob@example.net>
+Subject: Quarterly report and next week's review
+Date: Fri, 18 Dec 2026 09:12:41 +0000
+Message-ID: <20261218091241.4f1c@mail.example.org>
+Return-Path: <alice@example.org>
+Reply-To: Alice Rivera <alice@example.org>
+Authentication-Results: mx.example.net;
+ spf=pass smtp.mailfrom=example.org;
+ dkim=pass header.d=example.org header.s=mail2026;
+ dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=example.org
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.org;
+ s=mail2026; t=1797585161;
+ bh=3fQ2c8m1V0kY5r9pX7wL2nB6dJ4hT8sZ1aC3eG5iK7o=;
+ b=Q2hlY2sgdGhpcyBpcyBhbiBleGFtcGxlIHNpZ25hdHVyZSBibG9i
+  IGRvIG5vdCB2ZXJpZnkgaXQgaXMganVzdCBmaWxsZXIgdGV4dA==
+Received: from mail.example.org (mail.example.org [203.0.113.25])
+ by mx.example.net (Postfix) with ESMTPS id 3F8A21C4
+ for <bob@example.net>; Fri, 18 Dec 2026 09:12:43 +0000
+Received: from laptop.local (pool-203-0-113-25.example.org [203.0.113.25])
+ by mail.example.org (Postfix) with ESMTPSA id 91C2F0A1
+ for <bob@example.net>; Fri, 18 Dec 2026 09:12:42 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi Bob,
+
+The quarterly report is ready for review at https://example.org/reports/q4-2026.
+
+Please send your notes before Thursday's meeting.
+
+Thanks,
+Alice

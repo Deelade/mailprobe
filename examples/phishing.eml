@@ -1,0 +1,51 @@
+From: "Microsoft Account Team" <no-reply@microsoft-verify.com>
+To: finance@company.example
+Subject: Action required: your password expires today
+Date: Sat, 19 Dec 2026 23:02:55 +0000
+Message-ID: <20261219230255.c4d1@microsoft-verify.com>
+Return-Path: <no-reply@microsoft-verify.com>
+Reply-To: "Helpdesk" <helpdesk@outlook-verify.net>
+Authentication-Results: mx.company.example;
+ spf=pass smtp.mailfrom=microsoft-verify.com;
+ dkim=pass header.d=microsoft-verify.com header.s=s1;
+ dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=microsoft-verify.com
+Received: from mx.company.example (mx.company.example [10.20.30.40])
+ by mail.company.example (Postfix) with ESMTPS id D4E5F6A7
+ for <finance@company.example>; Sat, 19 Dec 2026 23:02:58 +0000
+Received: from outbound.mailhost.example (outbound.mailhost.example [192.0.2.18])
+ by mx.company.example (Postfix) with ESMTPS id 8B9C0D1E
+ for <finance@company.example>; Sat, 19 Dec 2026 23:02:57 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==b1_alt"
+
+--==b1_alt
+Content-Type: multipart/alternative; boundary="==b2_alt"
+
+--==b2_alt
+Content-Type: text/plain; charset="utf-8"
+
+Your Microsoft 365 password expires today. Confirm your account now:
+http://198.51.100.23/login/verify.php?account=update
+
+--==b2_alt
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Your Microsoft 365 password expires today.
+<a href="http://198.51.100.23/login/verify.php?account=update">https://www.microsoft.com/account</a></p>
+<p><a href="https://bit.ly/3xYzAbC">Open the secure portal</a> or use
+<a href="https://xn--mcrosoft-5za.com/secure">this mirror</a>.</p>
+<form action="http://198.51.100.23/login/verify.php" method="post">
+<input type="email" name="email">
+<input type="password" name="password">
+<button type="submit">Sign in</button>
+</form>
+</body></html>
+--==b2_alt--
+--==b1_alt
+Content-Type: text/html; name="Invoice_2026.html"
+Content-Disposition: attachment; filename="Invoice_2026.html"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHk+SW52b2ljZSBhdHRhY2hlZC48L2JvZHk+PC9odG1sPg==
+--==b1_alt--
